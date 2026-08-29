@@ -4,7 +4,7 @@
 
 - **Steam 创意工坊**：https://steamcommunity.com/sharedfiles/filedetails/?id=3790420158
 - **GitHub**：https://github.com/3322karry/sts2CalyrexMod
-- 依赖：BaseLib ｜ 本地化：简体中文 + English ｜ 当前版本：v1.2.17.107.1
+- 依赖：BaseLib ｜ 本地化：简体中文 + English ｜ 当前版本：v1.2.34.107.1
 - 创作许可：原创内容遵循 **CC BY-NC 4.0**（[[法律信息]]）
 
 ---
@@ -29,6 +29,7 @@
 ## 🛠 开发
 
 - [[技术说明]] ｜ [[版本历史]] ｜ [[版本列表]]
+- 每个版本的独立发布说明（含技术细节）：仓库 `docs/releases/`（https://github.com/3322karry/sts2CalyrexMod/tree/master/docs/releases）
 
 ## ⚖️ 法律
 
